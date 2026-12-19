@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/0008-string-to-integer-atoi) |
 | [0290-word-pattern](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/0290-word-pattern) |
+| [1844-replace-all-digits-with-characters](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Math
