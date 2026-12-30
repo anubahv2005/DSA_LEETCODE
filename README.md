@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/0912-sort-an-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/0001-two-sum) |
 | [0128-longest-consecutive-sequence](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0290-word-pattern](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/0290-word-pattern) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Union-Find
 |  |
@@ -33,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/0290-word-pattern) |
 | [1844-replace-all-digits-with-characters](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
@@ -53,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Two Pointers
