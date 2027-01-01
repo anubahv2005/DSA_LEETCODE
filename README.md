@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Stack
 |  |
@@ -111,4 +112,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anubahv2005/DSA_LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
