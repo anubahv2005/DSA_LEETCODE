@@ -7,15 +7,14 @@ class Solution(object):
         dig=[]
         for i in s:
             if i.isdigit():
-                if i not in dig:
+                if int(i) not in dig:
                     dig.append(int(i))
-        s=sorted(dig)
-        if len(s)==0:
+        if len(dig)==0:
             return -1
         else:
             first=dig[0]
             second=-1
-            for i in s:
+            for i in dig:
                 if i>first:
                     second=first
                     first=i
